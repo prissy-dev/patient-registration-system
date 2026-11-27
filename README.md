@@ -1,1 +1,1 @@
-# patient-registation-system
+# patient-registration-system
